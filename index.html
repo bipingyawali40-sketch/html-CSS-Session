@@ -1,91 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <link rel="stylesheet" href="index.css">
-    <title> Registration Form</title>
-</head>
-<body>
-    <form class="form-card">
-        <h1>Registration Form</h1>
-        <p class="sub">Fill in your details below:</p>
-        <!-- full name field -->
-        <div class="field">
-            <label class="title">Full Name 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="text" id="Full name" placeholder="Enter your full name" required> 
-        </div>
-        <!-- password field -->
-        <div class="field">
-            <label class="title">Password 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="password" id="password" placeholder="Enter your password" required>
-        </div>
-        <!-- address field -->
-        <div class="field">
-            <label class="title">Address 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="text" id="address" placeholder="Enter your address" required>
-        </div>
-        <!-- district field -->
-        <div class="field">
-            <label class="title">District 
-                <span class="text-danger">*</span>
-            </label>
-            <select id="district" required>
-                <option value="" disabled selected>Select your district</option>
-                <option value="rupandehi">Rupandehi</option>
-                <option value="kathmandu">Kathmandu</option>
-                <option value="bagmati">Bagmati</option>
-            </select>
-        </div>
-        <!--dob field -->
-        <div class="field">
-            <label class="title">Date of Birth 
-                <span class="text-danger">*</span>
-            </label>
-            <input type="date" id="dob" placeholder="MM/DD/YYYY" required>
-        </div>
-        <!-- gender field -->
-         <fieldset>
-            <span class="legend">Gender<span class="text-danger">*</span></span>
-            <div class="options">
-                <label class="option">
-                <input type="radio" name="gender" value="male"/><span>Male</span>
-                </label>
-                <label class="option">
-                <input type="radio" name="gender" value="female"/><span>Female</span>
-                </label>
-                </div>
-            </fieldset>
-                <!-- hobbies field -->
-        <fieldset>
-            <span class="legend">Hobbies<span class="text-danger">*</span></span>
-            <div class="options">
-                <label class="option">
-                    <input type="checkbox" name="Sports" value="cricket"/><span>Cricket</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="Sports" value="table_tennis"/><span>Table Tennis</span>
-                </label>
-                <label class="option">
-                    <input type="checkbox" name="Sports" value="chess"/><span>Chess</span>
-                </label>
-            </div>
-             </fieldset>
-            <!-- message field -->
-             <div class="field">
-                <label class="title">Message</label>
-                <textarea id="message" placeholder="Write your message here:"></textarea>
-             </div>
-<!-- Buttons field -->
- <div class="Buttons">
-    <button type="reset"> Reset </button>
-    <button type="submit"> Submit</button>
-       
-    </form>
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova website</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <!-- Header section -->
+    <header>
+        <nav class="container">
+            <a href="" class="logo"><span>Bipin</span><span>.</span></a>
+            <ul class="Nav-links">
+                <li><a href="">Home</a></li>
+                <li><a href="">Features</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Blog</a></li>
+            </ul>
+            <a href="" class="Nav-contacts">Get started</a>
+        </nav>
+    </header>
+    <!-- Main section -->
+    <section class="hero container">
+        <div class="hero-content">
+
+            <p class="Section-label"><span>Welcome to Nova</span></p>
+            <h1>Build Better<span>,Together.</span></h1>
+            <p>Simple Tools,Great experience</p>
+            <a href="" class="Nav-contacts">Get started→</a>
+        </div>
+
+    </section>
+    <!-- Cards  -->
+    <section>
+        </div>
+        <div class="grid">
+            <div class="cards">
+                <div class="card">
+                    <h1>⚡ </h1>
+                    <div>
+                        <h3>Fast Performance</h3>Experience lightning-fast performance.
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>✓ </h1>
+                    <div>
+                        <h3>Secure & Reliable</h3>Your data is always safe with us.
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>📄 </h1>
+                    <div>
+                        <h3>Responsive Design</h3>Looks great on every device
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>⚠️ </h1>
+                    <div>
+                        <h3>Team Collaboration</h3>Work together effortlessly
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>☁️ </h1>
+                    <div>
+                        <h3>Cloud Powered</h3>Access your data anywhere.
+                    </div>
+                </div>
+                <div class="card">
+                    <h1>☎️ </h1>
+                    <div>
+                        <h3>24/7 Support</h3>We are here to support you whenever you need us.
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+    </section>
 </body>
+
 </html>
